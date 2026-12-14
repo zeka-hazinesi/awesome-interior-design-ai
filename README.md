@@ -12,6 +12,7 @@ A curated list of awesome interior design tools
 * [REimagineHome](https://www.reimaginehome.ai/)
 * [RoomGPT](https://www.roomgpt.io/)
 * [Xona AI](https://xona.ai)
+* [Klarviz](https://klarviz.app) - AI visualization for rooms, kitchens, and gardens — upload a photo of an existing space, describe a renovation or redesign change, and preview a photo-realistic result.
 
 ### Youtube Chanels
 
